@@ -7,7 +7,7 @@ With the ey-core gem comes the ey-core console utility which allows to query the
 The backend will automatically allow/reject actions based on the api token the console is using. Upon a successful ey-core login said token is written on $HOME/.ey-core and picked up from there by the console. It's a good practice to issue ey-core whoami before opening the console to double check that the desired user is logged in.
 
 ### Addresses
-* List addresses allocated to the account
+* [List addresses allocated to the account](https://github.com/engineyard/core-client-rb/wiki/ey-core-console-Addresses-example#list-ips-addresses-allocated-to-an-account)
 * Provision a new address
 * Attach an address to an instance/server
 * Detach an address from an instance/server
