@@ -8,6 +8,6 @@ The backend will automatically allow/reject actions based on the api token the c
 
 ### Addresses
 * [List addresses allocated to the account](https://github.com/engineyard/core-client-rb/wiki/ey-core-console-Addresses-example#list-ips-addresses-allocated-to-an-account)
-* Provision a new address
-* Attach an address to an instance/server
-* Detach an address from an instance/server
+* [Provision a new address](https://github.com/engineyard/core-client-rb/blob/master/examples/console/address.md#provision-new-address)
+* [Attach an address to an instance/server](https://github.com/engineyard/core-client-rb/blob/master/examples/console/address.md#attach-address-to-instance)
+* [Detach an address from an instance/server](https://github.com/engineyard/core-client-rb/blob/master/examples/console/address.md#detach-address-from-instance)
